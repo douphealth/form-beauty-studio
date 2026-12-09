@@ -1,4 +1,5 @@
 import { HOME_FAQS } from "@/content/studio-faq";
+import { PRO_PRICE_DISPLAY } from "@/lib/pro";
 import { lazy, Suspense, useState } from "react";
 import { Link } from "react-router-dom";
 import {
@@ -58,6 +59,10 @@ const guides = [
     "How local image processing works",
   ],
   ["/learn/core-web-vitals-images", "Images and Core Web Vitals"],
+  [
+    "/learn/best-free-image-compression-tools",
+    "Free image compressors compared",
+  ],
 ];
 type Props = {
   onFormat?: (format: OutputFormat) => void;
@@ -166,7 +171,8 @@ export default function StudioResources({ onFormat, onQuality }: Props) {
           <h2>Which images slow your page down?</h2>
           <p>
             Inspect page image weight, formats and delivery with the website
-            image audit.
+            image audit, part of Pro: {PRO_PRICE_DISPLAY} once, no
+            subscription.
           </p>
         </div>
         <Link to="/pro">Explore the audit</Link>

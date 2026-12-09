@@ -40,7 +40,7 @@ export interface RouteEntry {
 
 export const HOME: RouteEntry = {
   path: "/",
-    updated: "2026-11-19",
+    updated: "2026-12-09",
   kind: "tool",
   title: "ImageAlchemy — Free Private Image Compressor (WebP, AVIF, JPEG, PNG)",
   description:

@@ -116,14 +116,15 @@ export default function StudioIntro({ onApplyQuality, ...props }: ComponentProps
             </>
           ) : (
             <>
-              Image compression <em>studio.</em>
+              Free private image <em>compressor.</em>
             </>
           )}
         </h1>
         {!props.hasFiles && (
           <p className="intro-description">
-            Compress, convert and resize images in your browser. Choose a
-            format, inspect the detail and download your files.
+            Compress, convert and resize JPEG, PNG, WebP and AVIF images on
+            your own device. MozJPEG, libwebp, OxiPNG and an AV1 encoder run
+            in your browser, so your files are never uploaded.
           </p>
         )}
         <DropZone {...props} />

@@ -1,8 +1,9 @@
+import { PRO_PRICE_DISPLAY } from "@/lib/pro";
+
 export const HOME_FAQS = [
   {
     question: "Is ImageAlchemy free?",
-    answer:
-      "The compression studio is free to use without an account. The website image audit is a separate Pro feature.",
+    answer: `The compression studio is free to use without an account. The website image audit is a separate Pro feature, a ${PRO_PRICE_DISPLAY} one-time purchase.`,
   },
   {
     question: "Where are my files processed?",
