@@ -14,7 +14,8 @@
  */
 
 // Read via the direct `import.meta.env` form so both Vite's build and Vitest substitute it.
-const env: Record<string, string | undefined> = import.meta.env;
+// `?? {}`: the prerender (SSR) bundle has no import.meta.env, and the homepage imports the price.
+const env: Record<string, string | undefined> = import.meta.env ?? {};
 
 function cleanBase(value: string | undefined): string {
   return (value ?? "").trim().replace(/\/$/, "");
