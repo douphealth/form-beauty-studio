@@ -86,7 +86,7 @@ export const ROUTES: RouteEntry[] = [
   },
   {
     path: "/learn/compress-images-for-web",
-    updated: "2026-11-25",
+    updated: "2026-12-10",
     kind: "guide",
     title: "How to Compress Images for the Web Without Losing Quality",
     description:
@@ -124,7 +124,7 @@ export const ROUTES: RouteEntry[] = [
   },
   {
     path: "/learn/best-free-image-compression-tools",
-    updated: "2026-11-25",
+    updated: "2026-12-10",
     kind: "guide",
     title: "Best Free Image Compression Tools in 2026 (Compared)",
     description:
@@ -134,7 +134,7 @@ export const ROUTES: RouteEntry[] = [
   },
   {
     path: "/learn/reduce-image-file-size",
-    updated: "2026-11-25",
+    updated: "2026-12-10",
     kind: "guide",
     title: "9 Proven Ways to Reduce Image File Size (2026)",
     description:
@@ -144,7 +144,7 @@ export const ROUTES: RouteEntry[] = [
   },
   {
     path: "/learn/jpeg-quality-guide",
-    updated: "2026-11-25",
+    updated: "2026-12-10",
     kind: "guide",
     title: "What JPEG Quality Should You Use? Settings That Work (2026)",
     description:
@@ -185,7 +185,7 @@ export const ROUTES: RouteEntry[] = [
   },
   {
     path: "/formats/jpeg",
-    updated: "2026-11-25",
+    updated: "2026-12-10",
     kind: "format",
     title: "JPEG Compressor — Reduce JPEG File Size Free, In-Browser",
     description:
@@ -195,7 +195,7 @@ export const ROUTES: RouteEntry[] = [
   },
   {
     path: "/formats/png",
-    updated: "2026-11-25",
+    updated: "2026-12-10",
     kind: "format",
     title: "PNG Compressor & Optimizer — Shrink PNG Files Free",
     description:
@@ -301,7 +301,7 @@ export const GLOSSARY: GlossaryEntry[] = [
   },
   {
     path: "/glossary/lossless-compression",
-    updated: "2026-11-25",
+    updated: "2026-12-10",
     term: "Lossless compression",
     title: "What Is Lossless Compression? (vs Lossy, Explained)",
     description:
